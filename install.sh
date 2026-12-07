@@ -1,7 +1,7 @@
 #!/bin/bash
 # MacIP Tools - Auto Installer for Linux
 set -e
-REPO="defin-nugraha/macip-tools"
+REPO="definocx/macip-tools"
 INSTALL_DIR="/usr/local/bin"
 TOOL_NAME="macip"
 echo "Installing MacIP Tools..."
