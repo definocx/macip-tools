@@ -13,7 +13,7 @@ BOLD='\033[1m'
 NC='\033[0m' # No Color
 
 # OSINT tool path
-TOOL_PATH="/home/hermes2/osint-net.py"
+TOOL_PATH="/usr/local/bin/osint-net.py"
 
 # Check if Python3 is available
 check_python() {
